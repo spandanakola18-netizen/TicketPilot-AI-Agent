@@ -1,0 +1,73 @@
+
+[
+  {
+    "id": 1,
+    "subject": "Refund not received",
+    "body": "My order was cancelled but I have not received my refund.",
+    "customer_email": "customer1@gmail.com",
+    "order_id": "A127"
+  },
+  {
+    "id": 2,
+    "subject": "Where is my order?",
+    "body": "Please tell me my delivery status.",
+    "customer_email": "customer2@gmail.com",
+    "order_id": "A123"
+  },
+  {
+    "id": 3,
+    "subject": "App crashing",
+    "body": "My application crashes when I click login.",
+    "customer_email": "customer3@gmail.com",
+    "order_id": ""
+  },
+  {
+    "id": 4,
+    "subject": "Payment deducted twice",
+    "body": "Money was deducted twice for my order.",
+    "customer_email": "customer4@gmail.com",
+    "order_id": "A124"
+  },
+  {
+    "id": 5,
+    "subject": "Delivery delay",
+    "body": "My package delivery is delayed.",
+    "customer_email": "customer5@gmail.com",
+    "order_id": "A123"
+  },
+  {
+    "id": 6,
+    "subject": "Refund request",
+    "body": "I want to cancel my order and request a refund.",
+    "customer_email": "customer6@gmail.com",
+    "order_id": "A124"
+  },
+  {
+    "id": 7,
+    "subject": "Website error",
+    "body": "The website shows an error when I open it.",
+    "customer_email": "customer7@gmail.com",
+    "order_id": ""
+  },
+  {
+    "id": 8,
+    "subject": "Order not received",
+    "body": "My order shows delivered but I did not receive it.",
+    "customer_email": "customer8@gmail.com",
+    "order_id": "A125"
+  },
+  {
+    "id": 9,
+    "subject": "Wrong product",
+    "body": "I received the wrong product.",
+    "customer_email": "customer9@gmail.com",
+    "order_id": "A126"
+  },
+  {
+    "id": 10,
+    "subject": "General enquiry",
+    "body": "What are your customer support working hours?",
+    "customer_email": "customer10@gmail.com",
+    "order_id": ""
+  }
+]
